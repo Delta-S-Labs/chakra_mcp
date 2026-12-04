@@ -17,19 +17,19 @@
   },
   "dependencies": {
     "@types/qrcode": "^1.5.6",
-    "dodopayments-checkout": "2.1.1",
+    "dodopayments-checkout": "2.2.0",
     "next": "16.4.6",
     "next-auth": "5.0.0-beta.32",
-    "posthog-js": "^1.450.0",
+    "posthog-js": "^1.456.2",
     "qrcode": "^1.5.4",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-google-recaptcha": "^3.1.0",
-    "recharts": "^3.10.1"
+    "recharts": "^3.11.3"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/react-google-recaptcha": "^2.1.9",
@@ -43,13 +43,14 @@
       "brace-expansion@<1.1.21": "^1.1.21",
       "brace-expansion@>=5.0.0 <5.0.12": "^5.0.12",
       "js-yaml@<4.3.2": "^4.3.2",
-      "dompurify@<3.4.17": "^3.4.17",
+      "dompurify@<3.5.0": "^3.5.0",
       "sharp@<0.35.5": "^0.35.5",
       "nanoid@<3.3.18": "^3.3.18",
       "fflate@<0.4.9": "^0.4.9",
       "source-map-js@<1.2.2": "^1.2.2",
       "zod@>=4.0.0 <4.6.6": "^4.6.6",
-      "minimatch@<11.0.1": "^11.0.3"
+      "minimatch@<11.0.8": "^11.0.8",
+      "cross-spawn@>=7.0.0 <7.1.0": "^7.1.0"
     }
   },
   "packageManager": "pnpm@9.15.9"
