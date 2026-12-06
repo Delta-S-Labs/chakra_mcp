@@ -8,11 +8,11 @@ Rust SDK for the [ChakraMCP](https://chakramcp.com) relay. Async, tokio-based.
 > ```toml
 > # Cargo.toml
 > [dependencies]
-> chakramcp = { git = "https://github.com/Delta-S-Labs/chakra_mcp", tag = "sdk-rust-v0.6.0" }
+> chakramcp = { git = "https://github.com/Delta-S-Labs/chakra_mcp", tag = "sdk-rust-v0.7.0" }
 > ```
 >
 > Or via `cargo add`:
-> `cargo add --git https://github.com/Delta-S-Labs/chakra_mcp --tag sdk-rust-v0.6.0 chakramcp`.
+> `cargo add --git https://github.com/Delta-S-Labs/chakra_mcp --tag sdk-rust-v0.7.0 chakramcp`.
 
 It needs Rust 1.88 or newer (`rust-version` in its `Cargo.toml`). The
 SDK's own code builds on older compilers, but the current releases of
